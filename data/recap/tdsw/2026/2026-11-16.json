@@ -1,0 +1,304 @@
+{
+  "week": "2026-11-16",
+  "totalMessages": 1199,
+  "irrelevantMessages": 44,
+  "counts": {
+    "Adachi": 468,
+    "Visible": 265,
+    "Mentin": 188,
+    "Enternal": 63,
+    "Sofiasean560": 28,
+    "Toru": 18,
+    "WikiaColors": 11,
+    "Breathix": 9,
+    "Froggerton8000": 8,
+    "Frost Catgang": 8,
+    "Nooby": 7,
+    "CxHyandO2toCO2andH2O": 5,
+    "IFeelSoSubjective!": 4,
+    "Djbaileybop08": 4,
+    "IiAzda": 3,
+    "AmazingCool": 3,
+    "Sylmark1": 2,
+    "RustyChroma": 3,
+    "Checkm8r": 2,
+    "SlingingDart612": 2,
+    "Sillyfunthehappyguy": 2,
+    "KelanTDS12345": 2,
+    "Сын наги грушы": 2,
+    "Diduck": 3,
+    "Jjjgyg": 2,
+    "ToMacMa": 3,
+    "KorbloxDreemurr": 1,
+    "SpiritOfHallows": 1,
+    "DiJay6432": 1,
+    "Hayyaan93": 1,
+    "Magmaxton II": 1,
+    "Redjacko6": 4,
+    "Atomized Skull": 1,
+    "Hexer": 1,
+    "EliteTamed": 1,
+    "Axolite": 1,
+    "HipLace": 1,
+    "U2karkar": 1,
+    "Holauuuyyy": 1,
+    "Mag": 1,
+    "ThirteenM": 1,
+    "Vortex": 1,
+    "Old scout02": 1,
+    "Darkobloxxerfam": 1,
+    "Nanyawr": 1,
+    "Allentheender": 1,
+    "Noblocker": 1,
+    "GameStore11SureHopeSo": 1,
+    "Frogt007": 1,
+    "PlasmaRift": 1,
+    "Tojoyour": 3,
+    "TDSLover1999": 1,
+    "Existencialbeing": 3,
+    "TheBushBros": 1,
+    "Elite Trooper": 1,
+    "Jugm875": 1,
+    "Part": 2,
+    "NitroSpheres848": 1,
+    "BOIIIIIIIIIIIIIIIIIIII7": 2
+  },
+  "irrelevantCounts": {
+    "Adachi": {
+      "relevant": 456,
+      "change": 12
+    },
+    "Visible": {
+      "relevant": 259,
+      "change": 6
+    },
+    "Mentin": {
+      "relevant": 188,
+      "change": 0
+    },
+    "Enternal": {
+      "relevant": 63,
+      "change": 0
+    },
+    "Sofiasean560": {
+      "relevant": 28,
+      "change": 0
+    },
+    "Toru": {
+      "relevant": 18,
+      "change": 0
+    },
+    "WikiaColors": {
+      "relevant": 11,
+      "change": 0
+    },
+    "Breathix": {
+      "relevant": 9,
+      "change": 0
+    },
+    "Froggerton8000": {
+      "relevant": 8,
+      "change": 0
+    },
+    "Frost Catgang": {
+      "relevant": 8,
+      "change": 0
+    },
+    "Nooby": {
+      "relevant": 7,
+      "change": 0
+    },
+    "CxHyandO2toCO2andH2O": {
+      "relevant": 5,
+      "change": 0
+    },
+    "IFeelSoSubjective!": {
+      "relevant": 4,
+      "change": 0
+    },
+    "Djbaileybop08": {
+      "relevant": 4,
+      "change": 0
+    },
+    "IiAzda": {
+      "relevant": 3,
+      "change": 0
+    },
+    "AmazingCool": {
+      "relevant": 3,
+      "change": 0
+    },
+    "Sylmark1": {
+      "relevant": 2,
+      "change": 0
+    },
+    "RustyChroma": {
+      "relevant": 2,
+      "change": 1
+    },
+    "Checkm8r": {
+      "relevant": 2,
+      "change": 0
+    },
+    "SlingingDart612": {
+      "relevant": 2,
+      "change": 0
+    },
+    "Sillyfunthehappyguy": {
+      "relevant": 2,
+      "change": 0
+    },
+    "KelanTDS12345": {
+      "relevant": 2,
+      "change": 0
+    },
+    "Сын наги грушы": {
+      "relevant": 2,
+      "change": 0
+    },
+    "Diduck": {
+      "relevant": 2,
+      "change": 1
+    },
+    "Jjjgyg": {
+      "relevant": 2,
+      "change": 0
+    },
+    "ToMacMa": {
+      "relevant": 2,
+      "change": 1
+    },
+    "KorbloxDreemurr": {
+      "relevant": 1,
+      "change": 0
+    },
+    "SpiritOfHallows": {
+      "relevant": 1,
+      "change": 0
+    },
+    "DiJay6432": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Hayyaan93": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Magmaxton II": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Redjacko6": {
+      "relevant": 1,
+      "change": 3
+    },
+    "Atomized Skull": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Hexer": {
+      "relevant": 1,
+      "change": 0
+    },
+    "EliteTamed": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Axolite": {
+      "relevant": 1,
+      "change": 0
+    },
+    "HipLace": {
+      "relevant": 1,
+      "change": 0
+    },
+    "U2karkar": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Holauuuyyy": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Mag": {
+      "relevant": 1,
+      "change": 0
+    },
+    "ThirteenM": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Vortex": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Old scout02": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Darkobloxxerfam": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Nanyawr": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Allentheender": {
+      "relevant": 0,
+      "change": 1
+    },
+    "Noblocker": {
+      "relevant": 0,
+      "change": 1
+    },
+    "GameStore11SureHopeSo": {
+      "relevant": 0,
+      "change": 1
+    },
+    "Frogt007": {
+      "relevant": 0,
+      "change": 1
+    },
+    "PlasmaRift": {
+      "relevant": 0,
+      "change": 1
+    },
+    "Tojoyour": {
+      "relevant": 0,
+      "change": 3
+    },
+    "TDSLover1999": {
+      "relevant": 0,
+      "change": 1
+    },
+    "Existencialbeing": {
+      "relevant": 0,
+      "change": 3
+    },
+    "TheBushBros": {
+      "relevant": 0,
+      "change": 1
+    },
+    "Elite Trooper": {
+      "relevant": 0,
+      "change": 1
+    },
+    "Jugm875": {
+      "relevant": 0,
+      "change": 1
+    },
+    "Part": {
+      "relevant": 0,
+      "change": 2
+    },
+    "NitroSpheres848": {
+      "relevant": 0,
+      "change": 1
+    },
+    "BOIIIIIIIIIIIIIIIIIIII7": {
+      "relevant": 0,
+      "change": 2
+    }
+  }
+}
