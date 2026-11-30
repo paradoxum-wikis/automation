@@ -1,0 +1,419 @@
+{
+  "week": "2026-11-23",
+  "totalMessages": 1442,
+  "irrelevantMessages": 135,
+  "counts": {
+    "Adachi": 423,
+    "Mentin": 398,
+    "Visible": 108,
+    "Enternal": 64,
+    "WikiaColors": 46,
+    "Lukeydarkslayer": 49,
+    "Sofiasean560": 36,
+    "Toru": 18,
+    "Nooby": 15,
+    "SpiritOfHallows": 66,
+    "RustyChroma": 12,
+    "Frost Catgang": 9,
+    "Breathix": 8,
+    "MaPieRk": 8,
+    "Goderator": 8,
+    "Nemesis2005": 7,
+    "Sylmark1": 7,
+    "Nanyawr": 7,
+    "Froggerton8000": 6,
+    "Ilovetf2somuchwow": 7,
+    "Redjacko6": 5,
+    "Bkind000 Games": 5,
+    "AmazingCool": 4,
+    "Painty Dev": 3,
+    "IiAzda": 3,
+    "Pacaleu": 2,
+    "Magmaxton II": 2,
+    "Q": 2,
+    "KelanTDS12345": 2,
+    "Plushie King": 2,
+    "Vortex": 2,
+    "RealMemor22": 1,
+    "Bman Shadow": 1,
+    "Userreal71": 7,
+    "Xtreme48-0GC": 1,
+    "Johnpaul10002": 1,
+    "Tianyou20": 1,
+    "MohammedNancyPro2K11": 1,
+    "RNGSpareMePls": 1,
+    "Dnasu": 1,
+    "SolAureus": 1,
+    "Waizerr": 1,
+    "Holauuuyyy": 1,
+    "Beehaife": 1,
+    "Bidsgarza": 1,
+    "Checkm8r": 1,
+    "DARKLORD250": 1,
+    "Tdcatgirl": 1,
+    "Pablogamer25pro": 1,
+    "Predictacolors": 1,
+    "Someone123": 1,
+    "Hexer": 1,
+    "Beefflip": 1,
+    "Generalistic": 1,
+    "IFeelSoSubjective!": 2,
+    "TDSWikiArchivist": 1,
+    "BOIIIIIIIIIIIIIIIIIIII7": 2,
+    "TheCommander": 3,
+    "BrillanceDisplayed": 1,
+    "Supra-bamb": 1,
+    "EliteTamed": 1,
+    "KorbloxDreemurr": 1,
+    "AndrewisAndrew": 1,
+    "Fishyfingerposer": 3,
+    "FallenMemories7": 1,
+    "MaxVeryChill04": 1,
+    "Tojoyour": 4,
+    "Mono": 3,
+    "Tirus 2": 1,
+    "CheaperNightingale068": 7,
+    "Yan234": 1,
+    "Soldier Gaming": 1,
+    "Minecraftfighter": 1,
+    "GodzillaTDS777": 1,
+    "Editinqbright": 1,
+    "Zionblee": 1,
+    "Somenotlolguy": 1,
+    "PlasmaRift": 1,
+    "Leonardobagi": 1,
+    "Mr anonymous": 3,
+    "Allentheender": 1,
+    "Noblocker": 1
+  },
+  "irrelevantCounts": {
+    "Adachi": {
+      "relevant": 401,
+      "change": 22
+    },
+    "Mentin": {
+      "relevant": 398,
+      "change": 0
+    },
+    "Visible": {
+      "relevant": 106,
+      "change": 2
+    },
+    "Enternal": {
+      "relevant": 64,
+      "change": 0
+    },
+    "WikiaColors": {
+      "relevant": 46,
+      "change": 0
+    },
+    "Lukeydarkslayer": {
+      "relevant": 41,
+      "change": 8
+    },
+    "Sofiasean560": {
+      "relevant": 34,
+      "change": 2
+    },
+    "Toru": {
+      "relevant": 18,
+      "change": 0
+    },
+    "Nooby": {
+      "relevant": 15,
+      "change": 0
+    },
+    "SpiritOfHallows": {
+      "relevant": 12,
+      "change": 54
+    },
+    "RustyChroma": {
+      "relevant": 12,
+      "change": 0
+    },
+    "Frost Catgang": {
+      "relevant": 9,
+      "change": 0
+    },
+    "Breathix": {
+      "relevant": 8,
+      "change": 0
+    },
+    "MaPieRk": {
+      "relevant": 8,
+      "change": 0
+    },
+    "Goderator": {
+      "relevant": 8,
+      "change": 0
+    },
+    "Nemesis2005": {
+      "relevant": 7,
+      "change": 0
+    },
+    "Sylmark1": {
+      "relevant": 7,
+      "change": 0
+    },
+    "Nanyawr": {
+      "relevant": 7,
+      "change": 0
+    },
+    "Froggerton8000": {
+      "relevant": 6,
+      "change": 0
+    },
+    "Ilovetf2somuchwow": {
+      "relevant": 5,
+      "change": 2
+    },
+    "Redjacko6": {
+      "relevant": 5,
+      "change": 0
+    },
+    "Bkind000 Games": {
+      "relevant": 5,
+      "change": 0
+    },
+    "AmazingCool": {
+      "relevant": 4,
+      "change": 0
+    },
+    "Painty Dev": {
+      "relevant": 3,
+      "change": 0
+    },
+    "IiAzda": {
+      "relevant": 3,
+      "change": 0
+    },
+    "Pacaleu": {
+      "relevant": 2,
+      "change": 0
+    },
+    "Magmaxton II": {
+      "relevant": 2,
+      "change": 0
+    },
+    "Q": {
+      "relevant": 2,
+      "change": 0
+    },
+    "KelanTDS12345": {
+      "relevant": 2,
+      "change": 0
+    },
+    "Plushie King": {
+      "relevant": 2,
+      "change": 0
+    },
+    "Vortex": {
+      "relevant": 2,
+      "change": 0
+    },
+    "RealMemor22": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Bman Shadow": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Userreal71": {
+      "relevant": 1,
+      "change": 6
+    },
+    "Xtreme48-0GC": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Johnpaul10002": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Tianyou20": {
+      "relevant": 1,
+      "change": 0
+    },
+    "MohammedNancyPro2K11": {
+      "relevant": 1,
+      "change": 0
+    },
+    "RNGSpareMePls": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Dnasu": {
+      "relevant": 1,
+      "change": 0
+    },
+    "SolAureus": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Waizerr": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Holauuuyyy": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Beehaife": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Bidsgarza": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Checkm8r": {
+      "relevant": 1,
+      "change": 0
+    },
+    "DARKLORD250": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Tdcatgirl": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Pablogamer25pro": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Predictacolors": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Someone123": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Hexer": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Beefflip": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Generalistic": {
+      "relevant": 1,
+      "change": 0
+    },
+    "IFeelSoSubjective!": {
+      "relevant": 1,
+      "change": 1
+    },
+    "TDSWikiArchivist": {
+      "relevant": 1,
+      "change": 0
+    },
+    "BOIIIIIIIIIIIIIIIIIIII7": {
+      "relevant": 1,
+      "change": 1
+    },
+    "TheCommander": {
+      "relevant": 1,
+      "change": 2
+    },
+    "BrillanceDisplayed": {
+      "relevant": 1,
+      "change": 0
+    },
+    "Supra-bamb": {
+      "relevant": 1,
+      "change": 0
+    },
+    "EliteTamed": {
+      "relevant": 1,
+      "change": 0
+    },
+    "KorbloxDreemurr": {
+      "relevant": 1,
+      "change": 0
+    },
+    "AndrewisAndrew": {
+      "relevant": 0,
+      "change": 1
+    },
+    "Fishyfingerposer": {
+      "relevant": 0,
+      "change": 3
+    },
+    "FallenMemories7": {
+      "relevant": 0,
+      "change": 1
+    },
+    "MaxVeryChill04": {
+      "relevant": 0,
+      "change": 1
+    },
+    "Tojoyour": {
+      "relevant": 0,
+      "change": 4
+    },
+    "Mono": {
+      "relevant": 0,
+      "change": 3
+    },
+    "Tirus 2": {
+      "relevant": 0,
+      "change": 1
+    },
+    "CheaperNightingale068": {
+      "relevant": 0,
+      "change": 7
+    },
+    "Yan234": {
+      "relevant": 0,
+      "change": 1
+    },
+    "Soldier Gaming": {
+      "relevant": 0,
+      "change": 1
+    },
+    "Minecraftfighter": {
+      "relevant": 0,
+      "change": 1
+    },
+    "GodzillaTDS777": {
+      "relevant": 0,
+      "change": 1
+    },
+    "Editinqbright": {
+      "relevant": 0,
+      "change": 1
+    },
+    "Zionblee": {
+      "relevant": 0,
+      "change": 1
+    },
+    "Somenotlolguy": {
+      "relevant": 0,
+      "change": 1
+    },
+    "PlasmaRift": {
+      "relevant": 0,
+      "change": 1
+    },
+    "Leonardobagi": {
+      "relevant": 0,
+      "change": 1
+    },
+    "Mr anonymous": {
+      "relevant": 0,
+      "change": 3
+    },
+    "Allentheender": {
+      "relevant": 0,
+      "change": 1
+    },
+    "Noblocker": {
+      "relevant": 0,
+      "change": 1
+    }
+  }
+}
